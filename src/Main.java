@@ -15,6 +15,5 @@ public class Main {
         fullName = fullName.replace("Ivanov Ivan Ivanovich", "Иванов Семён Семёнович");
         String newFullName = fullName.replace('ё', 'е');
         System.out.println("Данные Ф. И. О. сотрудника — " + newFullName);
-
     }
 }
